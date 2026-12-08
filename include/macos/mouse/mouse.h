@@ -16,7 +16,7 @@
     LEFT = kCGMouseButtonLeft
   } ClickType;
   
-  /// dummy functions
+  // dummy functions
   static bool initializeMouse() {
     return true;
   }
@@ -24,13 +24,13 @@
     ;
   }
   
-  /// Move the mouse cursor to a position on the screen
+  // Move the mouse cursor to a position on the screen
   void moveCursor(int x, int y);
   
-  /// Get current location of cursor
+  // Get current location of cursor
   CursorPoint getCursorLocation();
   
-  /// Click the mouse in a certain way
+  // Click the mouse in a certain way
   void clickMouse(ClickType type, bool click_down);
 #endif
 
